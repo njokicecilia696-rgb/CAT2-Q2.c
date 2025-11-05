@@ -1,0 +1,42 @@
+/*
+Njoki Cecilia
+CT100/G/26207/25
+C PROGRAM ON ARRAYS
+*/
+
+#include <stdio.h>
+int main(){
+float hours, rate, gross_pay, taxes, net_pay;
+printf ("enter hours worked in a week: ");
+scanf("%f", &hours);
+
+printf("enter hourly wage: ");
+scanf ("%f", &rate);
+
+//calculate gross pay
+if(hours>40){
+gross_pay= 40 * rate+ (hours - 40 * rate * 1.5);
+}
+else {
+gross_pay= hours * rate;
+}
+// calculate taxes
+if (gross_pay <=600){
+taxes = 0.15 * gross_pay;
+}else{
+taxes = (0.15 * 600) + (0.20 * (gross_pay- 600));
+}
+
+//calculating net pay
+net_pay=gross_pay - taxes;
+printf("\n gross_pay: $%.2f, gross_pay");
+printf("\n taxes: $%.2f", taxes);
+printf("\n net_pay: $%.2f", net_pay);
+return 0;
+}
+
+
+
+
+
+    
